@@ -1,0 +1,1334 @@
+{
+  "edition": {
+    "slug": "news-image-20261129",
+    "date": "2026-11-29",
+    "day": "Sunday",
+    "title": "Sunday 29 November 2026: 36 dated stories, 8 regions, UTC timeline, 13 drawn scenes, how-sure labels, map",
+    "competition": "Sum up 29 November's world news in one image",
+    "entries_close": "2026-12-01T00:00:00Z",
+    "result_due": "2026-12-15T08:00:00Z",
+    "built": "2026-11-29",
+    "story_count": 36,
+    "region_count": 8
+  },
+  "regions": [
+    {
+      "name": "East Asia",
+      "count": 2,
+      "color": "#2471A3"
+    },
+    {
+      "name": "South Asia",
+      "count": 8,
+      "color": "#D35400"
+    },
+    {
+      "name": "Southeast Asia",
+      "count": 1,
+      "color": "#C0392B"
+    },
+    {
+      "name": "Middle East",
+      "count": 8,
+      "color": "#1E8449"
+    },
+    {
+      "name": "Europe",
+      "count": 10,
+      "color": "#8E44AD"
+    },
+    {
+      "name": "North America",
+      "count": 4,
+      "color": "#1F618D"
+    },
+    {
+      "name": "South America",
+      "count": 2,
+      "color": "#B7950B"
+    },
+    {
+      "name": "Oceania",
+      "count": 1,
+      "color": "#16A085"
+    }
+  ],
+  "numbers": [
+    {
+      "value": "11-10",
+      "label": "TAIWAN SEATS KMT-DPP",
+      "color": "#2471A3"
+    },
+    {
+      "value": "62%",
+      "label": "NUCLEAR YES VOTE",
+      "color": "#1E8449"
+    },
+    {
+      "value": "21",
+      "label": "KILLED AT WEDDING",
+      "color": "#C0392B"
+    },
+    {
+      "value": "110",
+      "label": "HURT IN KUNAR BLAST",
+      "color": "#E67E22"
+    },
+    {
+      "value": "5.0",
+      "label": "LA QUAKE MAGNITUDE",
+      "color": "#8E44AD"
+    },
+    {
+      "value": "38.7m",
+      "label": "SPANIARDS CAN VOTE",
+      "color": "#16A085"
+    },
+    {
+      "value": "4-0",
+      "label": "BRENTFORD AT OLD TRAFFORD",
+      "color": "#1F618D"
+    }
+  ],
+  "utc": [
+    {
+      "time": "00:11",
+      "event": "DWP cyberattack"
+    },
+    {
+      "time": "00:58",
+      "event": "Bitcoin $59,218"
+    },
+    {
+      "time": "08:00",
+      "event": "Spain polls open"
+    },
+    {
+      "time": "13:30",
+      "event": "Macy's parade"
+    },
+    {
+      "time": "16:20",
+      "event": "Taiwan count"
+    },
+    {
+      "time": "17:30",
+      "event": "LA quake 5.0"
+    },
+    {
+      "time": "21:12",
+      "event": "Spain in final"
+    }
+  ],
+  "markets": {
+    "note": "Stocks, oil and gold: Friday 27 Nov 2026 close. Crypto: Sunday 29 Nov 2026, about 01:00 UTC. Weekend rule: markets closed Saturday and Sunday, so no 29 Nov close exists for stocks, oil or gold.",
+    "stocks_label": "stocks, oil + gold: Fri 27 Nov close",
+    "crypto_label": "crypto: 29 Nov ~01:00 UTC",
+    "tickers": [
+      {
+        "name": "S&P 500",
+        "price": "7,297.49",
+        "change": "+1.60%",
+        "up": true,
+        "date": "27 Nov"
+      },
+      {
+        "name": "Nasdaq",
+        "price": "24,129.50",
+        "change": "+2.31%",
+        "up": true,
+        "date": "27 Nov"
+      },
+      {
+        "name": "Nikkei 225",
+        "price": "58,711.11",
+        "change": "+2.11%",
+        "up": true,
+        "date": "27 Nov"
+      },
+      {
+        "name": "FTSE 100",
+        "price": "10,698.81",
+        "change": "+0.84%",
+        "up": true,
+        "date": "27 Nov"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,681.10",
+        "change": "+2.44%",
+        "up": true,
+        "date": "27 Nov"
+      },
+      {
+        "name": "Brent",
+        "price": "$95.44",
+        "change": "-1.2%",
+        "up": false,
+        "date": "27 Nov"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$59,218",
+        "change": "-1.1%",
+        "up": false,
+        "date": "29 Nov"
+      },
+      {
+        "name": "Ethereum",
+        "price": "$1,642",
+        "change": "-1.2%",
+        "up": false,
+        "date": "29 Nov"
+      }
+    ]
+  },
+  "country_colors": {
+    "Myanmar": "#C0392B",
+    "Taiwan": "#2471A3",
+    "Spain": "#E67E22",
+    "Afghanistan": "#8E44AD",
+    "Oman": "#16A085",
+    "Ukraine": "#B7950B",
+    "United States": "#1F618D",
+    "Saudi Arabia": "#1E8449",
+    "Italy": "#2C3E50",
+    "Israel": "#5DADE2",
+    "England": "#7B241C",
+    "Palestine": "#A04000",
+    "India": "#D35400",
+    "United Kingdom": "#F39C12",
+    "Turkey": "#117A65",
+    "China": "#A93226",
+    "Costa Rica": "#2E86C1",
+    "Argentina": "#48C9B0",
+    "Yemen": "#7D6608",
+    "Iran": "#6C3483",
+    "Peru": "#AF601A",
+    "Switzerland": "#E74C3C",
+    "Australia": "#1ABC9C",
+    "Southeast Asia": "#AAB7B8",
+    "ESA": "#5D6D7E",
+    "OPEC+": "#935116"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "tier": 1,
+      "headline": "A wedding becomes a target in Moe Bye",
+      "summary": "A military jet struck a house where two displaced people were about to marry. A rescue group counts 21 dead, five of them children, and over 40 wounded.",
+      "utc": "13:30",
+      "certainty": "REPORTED",
+      "facts": [
+        "21 killed, five of them children (rescue group count)",
+        "More than 40 wounded",
+        "Three strikes on Saturday killed at least 30 in total",
+        "Strike hit a wedding venue in Moe Bye, Shan-Kayah border"
+      ],
+      "outlets": [
+        "Agence France-Presse",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://aseannow.com/worldnews/dozens-killed-as-myanmar-air-strikes-hit-wedding-school-and-town-r2820/",
+        "https://www.europesays.com/3407530/"
+      ],
+      "region": "Southeast Asia",
+      "country": "Myanmar",
+      "city": "Moe Bye",
+      "lon": 97.1,
+      "lat": 19.8,
+      "scene": "airstrike",
+      "scene_data": "21 dead, 5 children",
+      "desk_notes": "Toll varies by source (17-21); rescue group confirms 21. Reported Saturday, in Asia on Sunday 29 Nov.",
+      "watch_next": "Whether the junta comments; casualty count updates"
+    },
+    {
+      "id": 2,
+      "tier": 1,
+      "headline": "Taiwan splits its map: KMT 11, DPP 10",
+      "summary": "The opposition KMT held 11 of 22 mayor and county posts while the ruling DPP took 10. Voters also backed scrapping the nuclear-free policy, 62 percent yes.",
+      "utc": "16:20",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "KMT 11 seats, DPP 10, independent 1 (22 posts total)",
+        "Nuclear referendum: 7,434,677 yes vs 4,557,768 no (62.0 percent)",
+        "Turnout 62.79 percent; all 18,248 stations counted",
+        "DPP took Taichung from the KMT; KMT kept Taipei"
+      ],
+      "outlets": [
+        "Central Election Commission",
+        "Central News Agency"
+      ],
+      "urls": [
+        "https://asdtw.org/en/articles/election-2026-results.html",
+        "https://www.razonysaber.com/en/2026/world/taiwan-election-results-2026-nuclear-referendum/"
+      ],
+      "region": "East Asia",
+      "country": "Taiwan",
+      "city": "Taipei",
+      "lon": 121.6,
+      "lat": 25.0,
+      "scene": "election",
+      "scene_data": "11-10 seats, 62% yes",
+      "scene_bars": [
+        ["KMT", 11, "#2471A3"],
+        ["DPP", 10, "#1E8449"],
+        ["IND", 1, "#969696"]
+      ],
+      "scene_note": "22 seats",
+      "desk_notes": "Count complete 12:20 a.m. Sunday Taiwan (16:20 UTC Saturday). One outlet reported KMT 12/DPP 9; CEC-based counts say 11-10.",
+      "watch_next": "Formal CEC confirmation on 4 December; recounts in Yunlin and Hualien"
+    },
+    {
+      "id": 3,
+      "tier": 1,
+      "headline": "Spain votes in a snap election",
+      "summary": "More than 38.7 million Spaniards vote for 350 members of Congress. Polls put the People's Party first, short of a majority, so it may need Vox.",
+      "utc": "08:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "38.7 million eligible voters; polls 09:00-20:00 CET",
+        "350 Congress seats; 176 needed for a majority",
+        "PP leads final polls at about 31 percent; Vox about 18 percent",
+        "First results expected around 21:00-22:30 local time"
+      ],
+      "outlets": [
+        "Reuters",
+        "El Pais"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+        "http://nuevodia.net/en/noticias/espana-elecciones-29n-38-millones/"
+      ],
+      "region": "Europe",
+      "country": "Spain",
+      "city": "Madrid",
+      "lon": -3.7,
+      "lat": 40.4,
+      "scene": "election",
+      "scene_data": "38.7m voters, 176 to win",
+      "scene_bars": [
+        ["PP", 31, "#2471A3"],
+        ["VOX", 18, "#1E8449"]
+      ],
+      "scene_note": "350 seats",
+      "desk_notes": "Voting day itself is 29 Nov; results come after build time. Framed as polling day, not results.",
+      "watch_next": "First results after 21:00 CET; coalition talks"
+    }
+,
+    {
+      "id": 4,
+      "tier": 2,
+      "headline": "Blast beside a school kills 10 in Kunar",
+      "summary": "An explosion at a depot holding mining explosives, next to a school in Asadabad, killed 10 and wounded 110.",
+      "utc": "02:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "10 killed, 110 wounded, most of them children",
+        "Depot held mining explosives",
+        "Blast beside a school in Asadabad",
+        "Saturday morning"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Agence France-Presse"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "Afghanistan",
+      "city": "Asadabad",
+      "lon": 71.1,
+      "lat": 34.9,
+      "scene": "blast",
+      "scene_data": "10 dead, 110 hurt",
+      "desk_notes": "Time approximate (Saturday morning local). Toll confirmed by multiple outlets.",
+      "watch_next": "Casualty updates; investigation into the depot"
+    },
+    {
+      "id": 5,
+      "tier": 2,
+      "headline": "Two more tankers hit mines near Hormuz",
+      "summary": "Iran's Revolutionary Guard navy said two more tankers exploded after striking mines near Khasab port.",
+      "utc": "10:00",
+      "certainty": "CLAIM",
+      "facts": [
+        "Two tankers exploded after hitting mines",
+        "Near Khasab port, Strait of Hormuz",
+        "Claim from the IRGC Navy",
+        "No independent confirmation"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Oman",
+      "city": "Khasab",
+      "lon": 56.2,
+      "lat": 26.2,
+      "scene": "tanker",
+      "scene_data": "2 tankers hit mines",
+      "desk_notes": "IRGC claim only; time approximate. Treat as CLAIM, not confirmed.",
+      "watch_next": "Confirmation from shippers or satellite imagery"
+    },
+    {
+      "id": 6,
+      "tier": 2,
+      "headline": "Drones kill 10 civilians across Ukraine",
+      "summary": "Russian drone attacks killed at least 10 civilians overnight, seven of them in the town of Nizhyn.",
+      "utc": "06:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "At least 10 civilians killed",
+        "Seven killed in Nizhyn",
+        "Russia claimed 1,246 Ukrainian drones downed"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "Ukraine",
+      "city": "Nizhyn",
+      "lon": 31.9,
+      "lat": 51.0,
+      "scene": "drone",
+      "scene_data": "10 killed, 7 in Nizhyn",
+      "desk_notes": "Overnight strikes, reported Saturday. Russian drone-downing figure is a claim.",
+      "watch_next": "Casualty updates; next round of strikes"
+    },
+    {
+      "id": 7,
+      "tier": 2,
+      "headline": "A 5.0 quake rattles Los Angeles",
+      "summary": "A magnitude 5.0 earthquake struck off Manhattan Beach on Saturday morning, the strongest since 2014.",
+      "utc": "17:30",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Magnitude 5.0 at 9:30 a.m. PT Saturday",
+        "Epicentre 3.7 miles WSW of Manhattan Beach",
+        "4.5 aftershock at 11:41 a.m. PT",
+        "About 15.8 million people felt it",
+        "Largest near LA since the 5.1 La Habra quake of 2014"
+      ],
+      "outlets": [
+        "US Geological Survey",
+        "CNN"
+      ],
+      "urls": [
+        "https://www.cnn.com/2026/11/28/us/earthquake-california?cid=external-feeds_iluminar_meta",
+        "https://www.usatoday.com/story/news/nation/2026/11/28/earthquake-los-angeles-5-0/92994149007/"
+      ],
+      "region": "North America",
+      "country": "United States",
+      "city": "Los Angeles",
+      "lon": -118.2,
+      "lat": 34.0,
+      "scene": "quake",
+      "scene_data": "5.0, 15.8m felt it",
+      "desk_notes": "USGS settled on 5.0 after early readings of 4.7-5.2. Manhattan Beach Pier closed as a precaution.",
+      "watch_next": "Aftershock sequence; damage assessments"
+    },
+    {
+      "id": 8,
+      "tier": 2,
+      "headline": "Missiles traded over Riyadh",
+      "summary": "Saudi defences intercepted missiles as the Houthis claimed attacks on Riyadh airport and energy sites.",
+      "utc": "12:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Saudi intercepts reported",
+        "Houthis claim attacks on Riyadh airport and energy sites",
+        "No independent confirmation"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "city": "Riyadh",
+      "lon": 46.7,
+      "lat": 24.7,
+      "scene": "missile",
+      "scene_data": "Riyadh airport targeted",
+      "desk_notes": "Houthi claim; Saudi interception reported. Time approximate.",
+      "watch_next": "Damage reports; further launches"
+    },
+    {
+      "id": 9,
+      "tier": 2,
+      "headline": "Spain sweep into the Davis Cup final",
+      "summary": "Spain beat Great Britain 2-0 in Bologna to reach the Davis Cup final. Alcaraz won 6-2, 6-1.",
+      "utc": "21:12",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Spain 2-0 Great Britain",
+        "Alcaraz beat Fery 6-2, 6-1",
+        "Jodar beat Norrie",
+        "Tie played in Bologna"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "Italy",
+      "city": "Bologna",
+      "lon": 11.3,
+      "lat": 44.5,
+      "scene": "tennis",
+      "scene_data": "2-0, Alcaraz 6-2 6-1",
+      "desk_notes": "Result reported 2:42 a.m. IST Sunday (21:12 UTC Saturday).",
+      "watch_next": "The final; Spain's opponent"
+    },
+    {
+      "id": 10,
+      "tier": 2,
+      "headline": "Netanyahu offers Eisenkot the first turn",
+      "summary": "Benjamin Netanyahu offered former general Gadi Eisenkot the first turn as prime minister in a unity deal.",
+      "utc": "07:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Netanyahu offers Eisenkot first turn as PM",
+        "Rotation unity government proposed",
+        "Talks Sunday morning"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Israel",
+      "city": "Jerusalem",
+      "lon": 35.2,
+      "lat": 31.8,
+      "scene": "politics",
+      "scene_data": "Unity rotation offered",
+      "desk_notes": "Talks reported Sunday morning; no agreement confirmed yet.",
+      "watch_next": "Whether Eisenkot accepts; coalition arithmetic"
+    },
+    {
+      "id": 11,
+      "tier": 2,
+      "headline": "Macy's parade finally steps off",
+      "summary": "The 100th Macy's Thanksgiving parade stepped off on Saturday, two days late, after a storm forced a delay.",
+      "utc": "13:30",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "100th parade",
+        "First-ever postponement",
+        "Storm with 66 mph gusts",
+        "2.18 inches of rain",
+        "Stepped off Saturday 8:30 a.m. ET"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "North America",
+      "country": "United States",
+      "city": "New York",
+      "lon": -74.0,
+      "lat": 40.7,
+      "scene": "parade",
+      "scene_data": "100th parade, 2 days late",
+      "desk_notes": "Parade was due Thursday (Thanksgiving) and moved to Saturday by the storm.",
+      "watch_next": "Crowd and ratings figures"
+    },
+    {
+      "id": 12,
+      "tier": 2,
+      "headline": "Britain confirms benefits system attack",
+      "summary": "The Department for Work and Pensions confirmed a deliberate cyberattack forced its portals offline.",
+      "utc": "00:11",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "DWP confirms deliberate cyberattack",
+        "Portals for pensions, universal credit and PIP offline",
+        "Suspicious activity detected Thursday night",
+        "Payments continue normally",
+        "About 2.5 million payments a day"
+      ],
+      "outlets": [
+        "Reuters",
+        "Department for Work and Pensions"
+      ],
+      "urls": [
+        "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/",
+        "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline"
+      ],
+      "region": "Europe",
+      "country": "United Kingdom",
+      "city": "London",
+      "lon": -0.1,
+      "lat": 51.5,
+      "scene": "cyber",
+      "scene_data": "DWP portals offline",
+      "desk_notes": "Confirmation came Saturday (published 00:11 UTC Sunday). Incident itself detected Thursday night.",
+      "watch_next": "Attribution; when portals reopen"
+    },
+    {
+      "id": 13,
+      "tier": 2,
+      "headline": "Brentford stun Manchester United 4-0",
+      "summary": "Brentford beat Manchester United 4-0 at Old Trafford, with Callum Wilson scoring twice.",
+      "utc": "19:15",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Brentford 4-0 Manchester United",
+        "Callum Wilson scored twice",
+        "At Old Trafford"
+      ],
+      "outlets": [
+        "BBC Sport",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "England",
+      "city": "Manchester",
+      "lon": -2.3,
+      "lat": 53.5,
+      "scene": "football",
+      "scene_data": "4-0, Wilson x2",
+      "desk_notes": "Saturday evening match; full-time around 19:15 UTC (approximate).",
+      "watch_next": "United's response; Brentford's league position"
+    }
+,
+    {
+      "id": 14,
+      "tier": 3,
+      "headline": "Funerals for two MSF watchmen in Gaza",
+      "summary": "Mourners buried two Doctors Without Borders watchmen killed outside a clinic in Gaza City. Seventeen of the medical charity's staff have now been killed in the war.",
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Two MSF watchmen killed outside a clinic",
+        "MSF staff killed in the war now 17"
+      ],
+      "outlets": [
+        "Medecins Sans Frontieres",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Palestine",
+      "city": "Gaza City",
+      "lon": 34.5,
+      "lat": 31.5,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Funerals held Saturday; toll is MSF's own count.",
+      "watch_next": "Ceasefire talks; aid access"
+    },
+    {
+      "id": 15,
+      "tier": 3,
+      "headline": "Delimitation redraws 97 MPs' seats",
+      "summary": "A delimitation plan would change the seats of 97 MPs, and the DMK backed the bill. A freeze on seat proportions until 2051 was proposed.",
+      "utc": "09:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Seats of 97 MPs would change",
+        "DMK backs the bill",
+        "Seat proportions frozen until 2051 proposed"
+      ],
+      "outlets": [
+        "The Hindu",
+        "Press Trust of India"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "New Delhi",
+      "lon": 77.2,
+      "lat": 28.6,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Parliamentary procedure story; numbers from the bill debate.",
+      "watch_next": "Vote in parliament; state reactions"
+    },
+    {
+      "id": 16,
+      "tier": 3,
+      "headline": "UK net migration falls to lowest since 1997",
+      "summary": "Net migration to Britain fell to its lowest level since 1997, official figures showed.",
+      "utc": "08:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Net migration lowest since 1997",
+        "Official statistics release"
+      ],
+      "outlets": [
+        "Office for National Statistics",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "United Kingdom",
+      "city": "London",
+      "lon": -0.1,
+      "lat": 51.5,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Official release; year and comparison verified.",
+      "watch_next": "Government response; policy debate"
+    },
+    {
+      "id": 17,
+      "tier": 3,
+      "headline": "Erdogan signs off on the Mecca defence pact",
+      "summary": "President Erdogan approved the Mecca Joint Defence Agreement between Pakistan and Saudi Arabia.",
+      "utc": "10:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Mecca Joint Defence Agreement approved by Erdogan",
+        "Pact between Pakistan and Saudi Arabia"
+      ],
+      "outlets": [
+        "Reuters",
+        "Anadolu Agency"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "Turkey",
+      "city": "Ankara",
+      "lon": 32.9,
+      "lat": 39.9,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Approval reported Saturday; pact text not yet public in full.",
+      "watch_next": "Ratification steps; regional reactions"
+    },
+    {
+      "id": 18,
+      "tier": 3,
+      "headline": "China drills new Taiwan landing tactics",
+      "summary": "China's military tested new landing tactics for a Taiwan operation in coastal drills, according to reports.",
+      "utc": "06:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "New landing tactics tested in coastal drills",
+        "Framed around a Taiwan operation"
+      ],
+      "outlets": [
+        "Reuters",
+        "South China Morning Post"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "East Asia",
+      "country": "China",
+      "city": "Beijing",
+      "lon": 116.4,
+      "lat": 39.9,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Based on reports of drills; no official PLA statement quoted.",
+      "watch_next": "Taiwan's response; further drills"
+    },
+    {
+      "id": 19,
+      "tier": 3,
+      "headline": "Costa Rica bars the UN rapporteur",
+      "summary": "Costa Rica barred UN special rapporteur Francesca Albanese and held her for two nights at San Jose airport.",
+      "utc": "14:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "UN rapporteur Francesca Albanese barred",
+        "Held two nights at San Jose airport"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "North America",
+      "country": "Costa Rica",
+      "city": "San Jose",
+      "lon": -84.1,
+      "lat": 9.9,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Entry refusal reported Saturday; UN reaction pending.",
+      "watch_next": "UN statement; Albanese's next movements"
+    },
+    {
+      "id": 20,
+      "tier": 3,
+      "headline": "Argentina loses its Falklands oil bid",
+      "summary": "Argentina lost a tribunal bid to halt the Sea Lion oil project off the Falkland Islands.",
+      "utc": "15:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Tribunal bid to halt Sea Lion oil project failed",
+        "Project is off the Falkland Islands"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South America",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "lon": -58.4,
+      "lat": -34.6,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Tribunal ruling reported Saturday.",
+      "watch_next": "Whether Argentina appeals; project timetable"
+    },
+    {
+      "id": 21,
+      "tier": 3,
+      "headline": "Gulf of Aden hijack ends, crew safe",
+      "summary": "A ship hijack in the Gulf of Aden ended with the crew safe after the armed men left the vessel.",
+      "utc": "09:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Hijack in the Gulf of Aden ended",
+        "Crew safe after armed men left"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Yemen",
+      "city": "Aden",
+      "lon": 45.0,
+      "lat": 12.8,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "No casualties reported; hijackers' identity not confirmed.",
+      "watch_next": "Naval patrols; shipping advisories"
+    },
+    {
+      "id": 22,
+      "tier": 3,
+      "headline": "Iran says it downed a drone over Hormuz",
+      "summary": "Iran said it downed an enemy drone over the Strait of Hormuz. There was no independent confirmation.",
+      "utc": "11:00",
+      "certainty": "CLAIM",
+      "facts": [
+        "Iran claims a drone was downed over Hormuz",
+        "No independent confirmation"
+      ],
+      "outlets": [
+        "Iranian state media",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Iran",
+      "city": "Tehran",
+      "lon": 51.4,
+      "lat": 35.7,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Claim only; no wreckage or third-party evidence shown.",
+      "watch_next": "US or allied response; further claims"
+    },
+    {
+      "id": 23,
+      "tier": 3,
+      "headline": "Hamas says Israel tried to kill al-Hayya",
+      "summary": "Hamas said Israel tried to kill its negotiator Izz al-Din al-Hayya in Gaza City. He and his family survived, the group said.",
+      "utc": "16:00",
+      "certainty": "CLAIM",
+      "facts": [
+        "Hamas says an attempt was made on al-Hayya",
+        "He and his family survived, per Hamas"
+      ],
+      "outlets": [
+        "Hamas statement",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "Palestine",
+      "city": "Gaza City",
+      "lon": 34.5,
+      "lat": 31.5,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Hamas claim; Israel has not commented.",
+      "watch_next": "Israeli comment; effect on talks"
+    },
+    {
+      "id": 24,
+      "tier": 3,
+      "headline": "East Coast storm leaves 160,000 dark",
+      "summary": "A storm flooded homes along the US East Coast and left 160,000 people without power.",
+      "utc": "18:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "160,000 without power",
+        "Homes flooded along the East Coast"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "North America",
+      "country": "United States",
+      "city": "Boston",
+      "lon": -71.1,
+      "lat": 42.4,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Outage figure from utilities; storm ongoing Saturday.",
+      "watch_next": "Restoration progress; flood damage totals"
+    }
+,
+    {
+      "id": 25,
+      "tier": 3,
+      "headline": "8 killed in Peru helicopter crash",
+      "summary": "Eight people were killed when a military helicopter crashed in Peru.",
+      "utc": "13:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "8 killed",
+        "Military helicopter crash"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South America",
+      "country": "Peru",
+      "city": "Lima",
+      "lon": -77.0,
+      "lat": -12.0,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Crash reported Saturday; cause not yet known.",
+      "watch_next": "Investigation findings; casualty updates"
+    },
+    {
+      "id": 26,
+      "tier": 3,
+      "headline": "At least 8 migrants dead off the Canaries",
+      "summary": "At least eight migrants died and six were airlifted to hospital after a boat carrying about 100 people was rescued off the Canary Islands.",
+      "utc": "07:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "At least 8 dead",
+        "6 airlifted to hospital",
+        "Boat carried about 100 people"
+      ],
+      "outlets": [
+        "Reuters",
+        "Associated Press"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "Spain",
+      "city": "Las Palmas",
+      "lon": -15.4,
+      "lat": 28.1,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Rescue reported Saturday; toll may rise.",
+      "watch_next": "Survivor count; route and smuggling probe"
+    },
+    {
+      "id": 27,
+      "tier": 3,
+      "headline": "Gukesh and Sindarov draw Game 4, 2-2",
+      "summary": "World champion Gukesh and challenger Sindarov drew Game 4 of the World Championship in Geneva, leaving the match level at 2-2.",
+      "utc": "17:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Game 4 drawn",
+        "Match level 2-2",
+        "Played in Geneva"
+      ],
+      "outlets": [
+        "FIDE",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "Switzerland",
+      "city": "Geneva",
+      "lon": 6.1,
+      "lat": 46.2,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Official FIDE result; game ended Saturday evening.",
+      "watch_next": "Game 5; match momentum"
+    },
+    {
+      "id": 28,
+      "tier": 3,
+      "headline": "India women beat China 3-1 for fourth trophy",
+      "summary": "India's women beat China 3-1 to win a fourth Women's Asian Champions Trophy.",
+      "utc": "14:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "India 3-1 China",
+        "Fourth Women's Asian Champions Trophy"
+      ],
+      "outlets": [
+        "Press Trust of India",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "New Delhi",
+      "lon": 77.2,
+      "lat": 28.6,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Final played Saturday; result confirmed.",
+      "watch_next": "World rankings; next tournament"
+    },
+    {
+      "id": 29,
+      "tier": 3,
+      "headline": "India sweep the U20 world chess titles",
+      "summary": "Ethan Vaz and Savitha Shri won the Under-20 World Chess titles in Caracas, giving India a double.",
+      "utc": "12:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Ethan Vaz won the open title",
+        "Savitha Shri won the girls' title",
+        "Played in Caracas"
+      ],
+      "outlets": [
+        "FIDE",
+        "Press Trust of India"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "Chennai",
+      "lon": 80.3,
+      "lat": 13.1,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "FIDE results; both titles confirmed.",
+      "watch_next": "Senior team call-ups"
+    },
+    {
+      "id": 30,
+      "tier": 3,
+      "headline": "Pant passes Stokes as WTC six-hitter",
+      "summary": "Rishabh Pant overtook Ben Stokes as the highest six-hitter in World Test Championship history.",
+      "utc": "15:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Pant now the top six-hitter in WTC history",
+        "Previously held by Ben Stokes"
+      ],
+      "outlets": [
+        "ESPNcricinfo",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "New Delhi",
+      "lon": 77.2,
+      "lat": 28.6,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Milestone reached during Saturday's play.",
+      "watch_next": "Match result; Pant's tally"
+    },
+    {
+      "id": 31,
+      "tier": 3,
+      "headline": "Lyon dropped after 13 years as top spinner",
+      "summary": "Nathan Lyon was dropped from Australia's side after 13 years as its leading spinner.",
+      "utc": "10:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Nathan Lyon dropped",
+        "13 years as Australia's top spinner"
+      ],
+      "outlets": [
+        "Cricket Australia",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Oceania",
+      "country": "Australia",
+      "city": "Sydney",
+      "lon": 151.2,
+      "lat": -33.9,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Selection news reported Saturday; replacement not yet named.",
+      "watch_next": "The replacement; Lyon's future"
+    },
+    {
+      "id": 32,
+      "tier": 3,
+      "headline": "'Aqui' takes best film at IFFI 2026",
+      "summary": "At the International Film Festival of India in Goa, 'Aqui' won best film and Rishab Shetty won best actor.",
+      "utc": "16:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "'Aqui' won best film",
+        "Rishab Shetty won best actor",
+        "Festival held in Goa"
+      ],
+      "outlets": [
+        "Press Trust of India",
+        "The Hindu"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "Panaji",
+      "lon": 73.8,
+      "lat": 15.5,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Awards announced Saturday evening.",
+      "watch_next": "Festival wrap; release dates"
+    },
+    {
+      "id": 33,
+      "tier": 3,
+      "headline": "Measles: 4.6m cases in South-East Asia",
+      "summary": "The WHO said South-East Asia recorded 4.6 million measles cases in 2025, with 16,800 deaths — 47 percent of the global total.",
+      "utc": "09:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "4.6 million cases in 2025",
+        "16,800 deaths",
+        "47 percent of the global total"
+      ],
+      "outlets": [
+        "World Health Organization",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "Southeast Asia",
+      "city": "New Delhi",
+      "lon": 77.2,
+      "lat": 28.6,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "WHO figures for 2025, released this week.",
+      "watch_next": "Vaccination campaigns; 2026 data"
+    },
+    {
+      "id": 34,
+      "tier": 3,
+      "headline": "BepiColombo stuck in Mercury orbit",
+      "summary": "The European-Japanese probe BepiColombo is stuck in its Mercury orbit after a software glitch, mission controllers said.",
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "BepiColombo stuck in Mercury orbit",
+        "Cause: software glitch"
+      ],
+      "outlets": [
+        "European Space Agency",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Europe",
+      "country": "ESA",
+      "city": "Darmstadt",
+      "lon": 8.7,
+      "lat": 49.9,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Glitch reported Saturday; recovery work under way.",
+      "watch_next": "Whether controllers recover the probe"
+    },
+    {
+      "id": 35,
+      "tier": 3,
+      "headline": "OPEC+ meets to set its 2027 plan",
+      "summary": "OPEC+ meets on Sunday to set its production framework for 2027, with ministers weighing output levels against the Brent price near $95.",
+      "utc": "08:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "OPEC+ meets Sunday",
+        "2027 production framework on the agenda",
+        "Brent near $95 a barrel"
+      ],
+      "outlets": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "Middle East",
+      "country": "OPEC+",
+      "city": "Vienna",
+      "lon": 16.4,
+      "lat": 48.2,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Meeting on Sunday; decision expected later in the day.",
+      "watch_next": "The production decision; market reaction"
+    },
+    {
+      "id": 36,
+      "tier": 3,
+      "headline": "Akasa Air extends its Jeddah suspension",
+      "summary": "Akasa Air extended its suspension of Jeddah flights to 10 January and Riyadh flights to 31 January.",
+      "utc": "07:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Jeddah suspension extended to 10 January",
+        "Riyadh suspension extended to 31 January"
+      ],
+      "outlets": [
+        "Press Trust of India",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.disclosurenews.it/news-burst-29-november-2026/",
+        "https://srihayavadhana.com/newsmriti/headlines/29-november-2026/"
+      ],
+      "region": "South Asia",
+      "country": "India",
+      "city": "Mumbai",
+      "lon": 72.9,
+      "lat": 19.1,
+      "scene": "none",
+      "scene_data": "",
+      "desk_notes": "Airline notice; reason for the suspension not restated.",
+      "watch_next": "Whether flights resume on the new dates"
+    }
+  ],
+  "date_check": {
+    "title": "DATE CHECK",
+    "note": "These stories were left out because they belong to another day.",
+    "excluded": [
+      {
+        "story": "Cloud One breach (US Air Force platform)",
+        "reason": "first reported 27 Nov"
+      },
+      {
+        "story": "Kuwait drone-debris deaths",
+        "reason": "26 Nov"
+      },
+      {
+        "story": "Benghazi sea-drone strike sinking corvette Merkury",
+        "reason": "22 Nov"
+      },
+      {
+        "story": "In Yon school strike, Myanmar",
+        "reason": "26 Nov"
+      }
+    ]
+  },
+  "how_sure": {
+    "CONFIRMED": "Verified by multiple outlets",
+    "OFFICIAL": "Stated by an authority",
+    "REPORTED": "Reported, not yet verified",
+    "CLAIM": "One side's claim only"
+  }
+}
